@@ -1,0 +1,27 @@
+name: kirz_ram_info
+description: A Flutter plugin to get total and used RAM information. iOS only.
+version: 0.1.0
+homepage: https://github.com/zaikir/flutter_ram_info
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.kirz_ram_info
+        pluginClass: KirzRamInfoPlugin
+      ios:
+        pluginClass: KirzRamInfoPlugin
